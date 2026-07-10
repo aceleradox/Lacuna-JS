@@ -29,5 +29,5 @@ Se você acabou de clonar este repositório em uma nova máquina, as pastas de d
 ### 1. Clonar o Repositório
 Abra o seu terminal na pasta desejada e execute o comando:
 ```bash
-git clone [https://github.com/seu-usuario/Lacuna-JS.git](https://github.com/seu-usuario/Lacuna-JS.git)
+git clone https://github.com/aceleradox/Lacuna-JS.git
 cd Lacuna-JS
