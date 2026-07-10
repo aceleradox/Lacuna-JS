@@ -1,0 +1,14 @@
+{
+  "version": "sub15",
+  "release": "0.1.0",
+  "appName": "lacuna.js",
+  "console": {
+    "developerMode": false,
+    "extraOptions": [
+      "--dev",
+      "--console",
+      "--port",
+      "--host"
+    ]
+  }
+}
