@@ -1,0 +1,9 @@
+{
+  "appName": "lacuna.js",
+  "backendPort": 3000,
+  "host": "127.0.0.1",
+  "developerMode": false,
+  "electron": {
+    "windowTitle": "Lacuna.js"
+  }
+}
